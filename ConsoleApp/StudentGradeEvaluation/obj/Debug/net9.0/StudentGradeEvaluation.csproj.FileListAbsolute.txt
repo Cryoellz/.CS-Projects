@@ -1,0 +1,15 @@
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\bin\Debug\net9.0\StudentGradeEvaluation.exe
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\bin\Debug\net9.0\StudentGradeEvaluation.deps.json
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\bin\Debug\net9.0\StudentGradeEvaluation.runtimeconfig.json
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\bin\Debug\net9.0\StudentGradeEvaluation.dll
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\bin\Debug\net9.0\StudentGradeEvaluation.pdb
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\obj\Debug\net9.0\StudentGradeEvaluation.GeneratedMSBuildEditorConfig.editorconfig
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\obj\Debug\net9.0\StudentGradeEvaluation.AssemblyInfoInputs.cache
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\obj\Debug\net9.0\StudentGradeEvaluation.AssemblyInfo.cs
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\obj\Debug\net9.0\StudentGradeEvaluation.csproj.CoreCompileInputs.cache
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\obj\Debug\net9.0\StudentGradeEvaluation.dll
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\obj\Debug\net9.0\refint\StudentGradeEvaluation.dll
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\obj\Debug\net9.0\StudentGradeEvaluation.pdb
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\obj\Debug\net9.0\StudentGradeEvaluation.genruntimeconfig.cache
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\obj\Debug\net9.0\ref\StudentGradeEvaluation.dll
+D:\code\repos\ADET\StudentGradeEvaluation\StudentGradeEvaluation\obj\Debug\net9.0\StudentG.817C408B.Up2Date
