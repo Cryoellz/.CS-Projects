@@ -1,0 +1,38 @@
+﻿@model IEnumerable<StudentManagementSystem.Models.Student>
+@{
+    ViewData["Title"] = "Registered Students";
+}
+
+<h2>Registered Students</h2>
+<a asp-action="Create" class="btn btn-primary mb-3">Register New Student</a>
+
+@if (!Model.Any())
+{
+    <p>No students registered yet.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Full Name</th>
+                <th>Course</th>
+                <th>Year Level</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var s in Model)
+            {
+                <tr>
+                    <td>@s.StudentId</td>
+                    <td>@s.FullName</td>
+                    <td>@s.Course</td>
+                    <td>@s.YearLevel</td>
+                    <td>@s.Email</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
